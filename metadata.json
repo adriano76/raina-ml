@@ -1,0 +1,5 @@
+{
+  "name": "Tay Emulation Control Center",
+  "description": "A research dashboard for managing the 'Tay' emulation experiment with safety controls, human-in-the-loop learning buffers, and real-time monitoring.",
+  "requestFramePermissions": []
+}
